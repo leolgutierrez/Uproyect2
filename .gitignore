@@ -1,0 +1,39 @@
+# Archivos de sistema
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# Proyecto local de Unity
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# Configuración de Rider y VSCode
+.idea/
+.vscode/
+*.code-workspace
+
+# Datos personales
+*.pdb
+*.mdb
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de Unity Collab
+.collab/
+
+# Archivos generados por paquetes
+Packages/com.unity.package-manager-ui/
